@@ -58,12 +58,13 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 
 <!-- ============ HOME ============ -->
 <style>
-.hero{position:relative;background:#1d2b4a;color:#fff;min-height:clamp(380px,46vw,560px);display:grid;align-items:end;overflow:hidden}
+.hero{position:sticky;top:var(--navh,57px);z-index:0;background:#1d2b4a;color:#fff;height:calc(100svh - var(--navh,57px));min-height:440px;display:grid;align-items:end;overflow:hidden}
+.home-rest{position:relative;z-index:1;background:var(--bg);box-shadow:0 -10px 30px rgba(0,0,0,.18)}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 55%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,43,74,.15) 0%,rgba(29,43,74,.1) 45%,rgba(18,26,46,.82) 100%)}
 .hero .top{position:relative;z-index:1;padding:0 max(5vw,16px) clamp(28px,4vw,48px)}
 .hero h1{font-size:clamp(40px,6vw,72px);line-height:1;text-shadow:0 2px 18px rgba(0,0,0,.35)}
-.hero .tag{font:500 clamp(19px,2.3vw,26px)/1.25 Newsreader,Georgia,serif;color:#fff;margin:12px 0 6px;max-width:34ch}
+.hero .tag{font:500 clamp(19px,2.3vw,28px)/1.25 Newsreader,Georgia,serif;color:#fff;margin:14px 0 6px;max-width:none}
 .hero .role{font-size:15.5px;color:#d6e2fb;margin:0}
 .credit{position:absolute;z-index:1;right:12px;bottom:8px;font-size:12.5px;color:#c9d6f5;margin:0;max-width:none}
 .credit a{color:#c9d6f5}
@@ -77,7 +78,7 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .news li{padding:12px 0;border-top:1px solid var(--line)}
 .news b{display:block;color:var(--acc);font-size:14.5px}
 @media(max-width:820px){.home2{grid-template-columns:1fr}}
-@media(max-width:600px){.credit{position:relative;right:auto;bottom:auto;padding:0 16px 10px}}
+@media(max-width:600px){.credit{position:relative;right:auto;bottom:auto;padding:0 16px 10px}.hero{position:relative;top:auto;height:auto;min-height:72svh}}
 </style>
 <section class="page" id="p-home">
 <div class="hero">
@@ -88,7 +89,7 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 </div>
 <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Starling_murmuration_Primorsko3_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg">Starling murmuration, Primorsko</a> by Katunchi, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons (cropped)</p>
 </div>
-<div class="band"><div class="wrap home2">
+<div class="band home-rest"><div class="wrap home2">
 <div>
 <h2>Welcome</h2>
 <p>I am a Marie Skłodowska-Curie Postdoctoral Fellow at the University of Portsmouth, UK. My research is grounded in ecological psychology (Gibson, 1979) and dynamical systems (Kelso &amp; Turvey, 1980).</p>
@@ -143,9 +144,10 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 <style>
 .emo{background:#163a33;color:#eaf5ef}
 .emo a{color:#9fe3c4}
-.emoh{background:#0f2b26;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center}
+.emoh{background:#0f2b26;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:center;min-height:clamp(300px,34vw,440px);padding-block:clamp(24px,3vw,40px)}
 .emoh p{color:#bfe6d3}
-.emoh img{width:clamp(150px,20vw,240px);height:auto;display:block}
+.emoh img{width:clamp(220px,30vw,400px);height:auto;display:block;margin-right:clamp(0px,4vw,60px)}
+@media(max-width:640px){.emoh{grid-template-columns:1fr}.emoh img{width:min(260px,70vw);justify-self:center;margin:0}}
 .e2{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(24px,4vw,56px);align-items:start}
 .e2 h3{color:#fff;margin-top:6px}
 .e2 figure{margin:0}
@@ -342,7 +344,7 @@ const th=[
 ['eye','Gaze and posture','How are eye movements and balance coordinated? Our studies show a strong functional link between saccadic eye movements and postural sway that holds across visual environments and memory demands, and that even wearing an eye tracker can change body sway.','Neuroscience Letters (2019, 2020, 2021); Adaptive Behavior (2024)'],
 ['gap','Calibration and spatial perception','How does practice change what people perceive they can do? From wheelchair users estimating doorway widths to gamers negotiating virtual curves, I study how experience tunes perception to action capabilities.','Psychology & Neuroscience (2014); Ergonomics (2019)'],
 ['emo','Emotion, workload and the perception–action loop','How do anxiety and mental workload reshape attention and action? Anxiety disrupted attentional control in less experienced drivers, while phone use raised cognitive workload, measured through pupil dilation.','Applied Ergonomics (2019); Brazilian Journal of Motor Behavior (2021)']];
-document.getElementById('themes').innerHTML=th.map((x,i)=>`<article class="th${i===4?' wide':''}"><svg viewBox="0 0 52 52" aria-hidden="true">${ic[x[0]]}</svg><div><h3>${esc(x[1])}</h3><p>${esc(x[2])}</p><p class="kp"><i>Key papers:</i> ${esc(x[3])}</p></div></article>`).join('');
+document.getElementById('themes').innerHTML=th.map((x,i)=>`<article class="th${i===4?' wide':''}"><svg viewBox="0 0 52 52" aria-hidden="true">${ic[x[0]]}</svg><div><h3>${esc(x[1])}</h3><p>${esc(x[2])}</p><p class="kp"><i>Suggested reading:</i> ${esc(x[3])}</p></div></article>`).join('');
 
 const P=[
 [2026,'Chapter','Penedo, T., Rodrigues, S. T., Gotardi, G. C., Fontes, S. R., da Silva, L. G. S., & Barbieri, F. A.','The unseen risk: How visual impairments impact car driving in Parkinson’s disease','In S. T. Rodrigues, C. T. Bonnet & J. A. Barela (Eds.), Perception-Action Coupling: From Posture and Gaze to Cognition and Clinical Applications (pp. 183–212). Canal 6 Editora.','10.52050/9788579177101-9'],
@@ -381,6 +383,7 @@ q.addEventListener('input',render);
 document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{kind=b.dataset.k;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));render()}));
 render();
 
+{const n=document.querySelector('nav');const setH=()=>document.documentElement.style.setProperty('--navh',n.offsetHeight+'px');setH();addEventListener('resize',setH)}
 const pages=['home','about','emotion','research','publications','cv'];
 const show=()=>{
 const h0=location.hash.slice(1),h=h0==='contact'?'cv':h0,id=pages.includes(h)?h:'home';
