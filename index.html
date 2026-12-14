@@ -146,17 +146,20 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .emo a{color:#9fe3c4}
 .emoh{background:#0f2b26;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 32px;align-items:center}
 .emoh p{color:#bfe6d3}
-.emoh img{width:clamp(110px,13vw,160px);height:auto;display:block}
-@media(max-width:520px){.emoh{grid-template-columns:1fr}.emoh img{width:120px}}
+.emoh img{width:clamp(170px,19vw,240px);height:auto;display:block}
+@media(max-width:520px){.emoh{grid-template-columns:1fr}.emoh img{width:170px}}
 .e2{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(24px,4vw,56px);align-items:start}
 .e2 h3{color:#fff;margin-top:6px}
 .e2 figure{margin:0}
 .e2 figure img{width:100%;border-radius:16px;display:block}
 .e2 figcaption{font-size:14px;color:#b4cfc3;margin-top:10px}
 .steps{list-style:none;padding:0;margin:0 0 16px}
-.steps li{position:relative;padding:0 0 14px 44px}
+.steps li{position:relative;padding:0 0 16px 62px}
 .steps li b{display:block;color:#fff}
-.steps li::before{content:attr(data-n);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:#9fe3c4;color:#163a33;font:700 14px/30px Figtree,sans-serif;text-align:center}
+.exp{padding-left:20px;margin:0 0 16px}
+.exp li{margin-bottom:10px}
+.exp b{color:#fff}
+.steps li::before{content:attr(data-n);position:absolute;left:0;top:0;width:48px;height:28px;border-radius:999px;background:#9fe3c4;color:#163a33;font:700 13.5px/28px Figtree,sans-serif;text-align:center}
 .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,3vw,40px);margin-top:40px;padding-top:30px;border-top:1px solid #2f5a50}
 .row2 h3{color:#fff}
 .upd{margin-top:40px;padding-top:30px;border-top:1px solid #2f5a50}
@@ -199,14 +202,19 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 <h3>Why this project</h3>
 <p>Bicycles and e-scooters are greener alternatives to cars, but cyclists and e-scooter riders are among the most vulnerable road users. Many riding accidents involve no one else: the rider misjudges a gap or an obstacle, then falls or collides. Less experienced and less confident riders appear to be at greater risk, and concerns about safety are one of the main reasons people give for not riding.</p>
 <p>This project asks how a rider’s <b>affective profile</b> shapes whether they judge they can ride through a gap, and how they actually ride through it. By affective profile we mean how much control riders feel they have over riding, how confident they feel, and how fearful or anxious they are about it.</p>
-<h3 style="margin-top:26px">What we do</h3>
+<h3 style="margin-top:26px">Work Packages (WPs)</h3>
 <ol class="steps">
-<li data-n="1"><b>Co-design with regular city cyclists</b>People who cycle around the city will test our indoor gap-crossing task and tell us how realistic it feels. The aim is not to bring the road into the laboratory, but to make sure the task keeps the key features of real gap crossing in traffic, so that our findings can generalise beyond the lab.</li>
-<li data-n="2"><b>Feelings and action in returning cyclists</b>People who can ride a bike but have not cycled in the city for a while will perform the co-designed task, whatever their level of perceived control and confidence in cycling. We will relate their affective profile to the gaps they judge passable, the gaps they choose to cross or avoid, and how they ride through.</li>
-<li data-n="3"><b>From findings to training</b>Can riders' perceived control be improved through training? Building on our findings, we will design and test a training programme for riders with low perceived control. More broadly, the results will inform safer cycling and micromobility design, and transport policy.</li>
+<li data-n="WP1"><b>Co-design with regular city cyclists</b>People who cycle around the city will test our indoor gap-crossing task and tell us how realistic it feels. The aim is not to bring the road into the laboratory, but to make sure the task keeps the key features of real gap crossing in traffic, so that our findings can generalise beyond the lab.</li>
+<li data-n="WP2"><b>Feelings and action in returning cyclists</b>People who can ride a bike but have not cycled in the city for a while will perform the co-designed task, whatever their level of perceived control and confidence in cycling. We will relate their affective profile to the gaps they judge passable, the gaps they choose to cross or avoid, and how they ride through.</li>
+<li data-n="WP3"><b>From findings to training</b>Can riders' perceived control be improved through training? Building on our findings, we will design and test a training programme for riders with low perceived control. More broadly, the results will inform safer cycling and micromobility design, and transport policy.</li>
 </ol>
-<h3 style="margin-top:22px">What we expect</h3>
-<p>We expect that riders with lower perceived control will underestimate the gaps they can actually ride through, avoid gaps they could safely cross, and rely on fewer ways of getting through them, such as braking or turning the handlebar.</p>
+<h3 style="margin-top:22px">Expected results</h3>
+<ul class="exp">
+<li><b>Affordance-based riding.</b> We expect regular city cyclists to scale their crossing decisions and success to their own maximum action capability (MAC), the narrowest gap they can actually ride through. Returning cyclists should do the same, although with a lower MAC.</li>
+<li><b>The role of perceived control.</b> Our main hypothesis is that riders with lower perceived control will (a) underestimate their own action boundary, showing a larger gap between perceived and actual MAC; (b) make more conservative decisions, avoiding gaps they could in fact cross, with more errors; and (c) rely on a narrower range of crossing strategies, such as braking or turning the handlebar.</li>
+<li><b>Gaze and braking.</b> We expect how riders scan the scene and how they decelerate to change with gap width, cycling experience and affective profile. We will also explore possible gender differences in how riders judge and cross gaps.</li>
+<li><b>A realistic, co-designed task.</b> Interviews with regular cyclists will show how well the task matches everyday riding, refine it for later studies, and help build a short questionnaire on fear of riding in specific situations.</li>
+</ul>
 </div>
 <figure>
 <img src="emotion-rouen-task.jpg" alt="A rider on an e-scooter passing between two tall poles in a sports hall">
@@ -218,7 +226,8 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 <div class="ug">
 <ol class="log">
 <li class="done"><b>September 2026</b>The project started at the University of Portsmouth.</li>
-<li class="done"><b>December 2026</b>Paper from my earlier e-scooter study (Rouen) submitted for publication.</li>
+<li class="done"><b>November 2026</b>Two seminars for MSc Sport Psychology students at the University of Portsmouth: one on pressure training in sport, and one on affective Gibsonian psychology.</li>
+<li class="done"><b>December 2026</b>Paper from my earlier e-scooter study (Rouen) revised and now in its second round of peer review.</li>
 <li class="done"><b>December 2026</b>Ethics application submitted.</li>
 <li class="now"><b>Now</b>Pre-registering the studies on the Open Science Framework (OSF) and pilot testing the gap-crossing task.</li>
 </ol>
