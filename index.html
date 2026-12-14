@@ -62,7 +62,7 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 55%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,43,74,.15) 0%,rgba(29,43,74,.1) 45%,rgba(18,26,46,.82) 100%)}
 .hero .top{position:relative;z-index:1;padding:0 max(5vw,16px) clamp(28px,4vw,48px)}
-.hero h1{font-size:clamp(44px,7vw,80px);line-height:1;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hero h1{font-size:clamp(40px,6vw,72px);line-height:1;text-shadow:0 2px 18px rgba(0,0,0,.35)}
 .hero .tag{font:500 clamp(19px,2.3vw,26px)/1.25 Newsreader,Georgia,serif;color:#fff;margin:12px 0 6px;max-width:34ch}
 .hero .role{font-size:15.5px;color:#d6e2fb;margin:0}
 .credit{position:absolute;z-index:1;right:12px;bottom:8px;font-size:12.5px;color:#c9d6f5;margin:0;max-width:none}
@@ -83,7 +83,7 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 <div class="hero">
 <img src="home-starlings-primorsko.jpg" alt="A starling murmuration over trees and the sea at dusk">
 <div class="top">
-<h1>Gisele Gotardi</h1>
+<h1>Research by Gisele Gotardi</h1>
 <p class="tag">Behaviour emerges from the organism–environment system</p>
 </div>
 <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Starling_murmuration_Primorsko3_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F.jpg">Starling murmuration, Primorsko</a> by Katunchi, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons (cropped)</p>
@@ -91,8 +91,8 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 <div class="band"><div class="wrap home2">
 <div>
 <h2>Welcome</h2>
-<p>I am a human movement scientist and Marie Skłodowska-Curie Postdoctoral Fellow at the University of Portsmouth, UK. I investigate how people learn and control motor skills across the lifespan. My research is grounded in ecological psychology (Gibson, 1979) and dynamical systems (Kelso &amp; Turvey, 1980). I study how people perceive and act in goal-directed ways, relative to the relationship between their body and their environment.</p>
-<p>My current project, <a href="#emotion">eMotion for the Planet</a>, asks whether the same gap can look passable to a calm rider and too tight to an anxious one, and what that means for getting more people onto bikes and e-scooters.</p>
+<p>I am a Marie Skłodowska-Curie Postdoctoral Fellow at the University of Portsmouth, UK. My research is grounded in ecological psychology (Gibson, 1979) and dynamical systems (Kelso &amp; Turvey, 1980).</p>
+<p>My current project, <a href="#emotion">eMotion for the Planet</a>, asks how cyclists with different affective profiles perceive their environment and regulate their movements to ride safely.</p>
 <div class="btns" style="margin-top:8px"><a class="btn p" href="#emotion">About the project</a><a class="btn s" style="color:var(--ink);border-color:var(--line)" href="#research">My research</a></div>
 </div>
 <div>
@@ -143,9 +143,9 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 <style>
 .emo{background:#163a33;color:#eaf5ef}
 .emo a{color:#9fe3c4}
-.emoh{background:#0f2b26;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 32px;align-items:center}
+.emoh{background:#0f2b26;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center}
 .emoh p{color:#bfe6d3}
-.emoh img{width:clamp(110px,14vw,170px);height:auto;display:block}
+.emoh img{width:clamp(150px,20vw,240px);height:auto;display:block}
 .e2{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(24px,4vw,56px);align-items:start}
 .e2 h3{color:#fff;margin-top:6px}
 .e2 figure{margin:0}
@@ -163,7 +163,7 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .eu img{display:block;width:100%;max-width:300px;background:#fff;border-radius:10px;padding:10px 14px;margin-bottom:12px}
 .eu p{font-size:13.5px;color:#b4cfc3;margin:0}
 @media(max-width:860px){.e2,.row2{grid-template-columns:1fr}.e2 figure{max-width:420px}}
-@media(max-width:520px){.emoh{grid-template-columns:1fr}}
+
 </style>
 <section class="page" id="p-emotion">
 <div class="ph emoh"><div><h1>eMotion for the Planet</h1><p>Affective affordances and engagement with climate-friendly transport</p></div><img src="eMotion_logo_bike.png" alt="eMotion for the Planet logo: a cyclist riding on top of the Earth"></div>
@@ -190,7 +190,10 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 <div><h3>Team</h3>
 <ul class="team">
 <li>Gisele Gotardi<span>Marie Skłodowska-Curie Fellow, University of Portsmouth, UK</span></li>
-<li>Matt Miller-Dicks<span>University of Portsmouth, UK</span></li>
+<li>Matt Miller-Dicks<span>Supervisor, University of Portsmouth, UK</span></li>
+</ul>
+<h3 style="margin-top:18px">Collaborator</h3>
+<ul class="team">
 <li>Ludovic Seifert<span>University of Rouen Normandy, France</span></li>
 </ul></div>
 <div><h3>Updates</h3>
@@ -302,6 +305,7 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 <ul class="links">
 <li><a href="https://scholar.google.com/citations?user=3zJhs2AAAAAJ&amp;hl=en">Google Scholar <span>↗</span></a></li>
 <li><a href="https://orcid.org/0000-0001-8442-3710">ORCID <span>↗</span></a></li>
+<li><a href="https://www.port.ac.uk/about-us/structure-and-governance/our-people/our-staff/gisele-gotardi">University of Portsmouth profile <span>↗</span></a></li>
 <li><a href="https://www.researchgate.net/profile/Gisele-Gotardi">ResearchGate <span>↗</span></a></li>
 </ul></div>
 </div></div>
@@ -346,7 +350,7 @@ const P=[
 [2024,'Article','Gotardi, G. C., van der Kamp, J., Navarro, M., Savelsbergh, G. J. P., & Rodrigues, S. T.','Affordance-based control of braking in cycling: Experience reveals differences in the style of control','Human Movement Science, 95, 103225.','10.1016/j.humov.2024.103225'],
 [2024,'Article','Brito, M. B., Gotardi, G. C., Rodrigues, S. T., Jacomassi, D. G., Bonnet, C. T., & Polastri, P. F.','Functional relation between postural sway and saccadic eye movements is strong and not altered by moving visual environment and concomitant memory task','Adaptive Behavior, 32(4), 301–312.','10.1177/10597123231208034'],
 [2024,'Chapter','Rodrigues, S. T., Gotardi, G. C., & Aguiar, S. A.','Effects of vision on postural control in neurologically healthy individuals','In F. A. Barbieri, R. Vitório, & P. C. R. dos Santos (Eds.), Locomotion and Posture in Older Adults (2nd ed., pp. 293–312). Springer.','10.1007/978-3-031-74123-4_15'],
-[2024,'Thesis','Gotardi, G. C.','Visually guided actions of urban traffic users: Towards an affordance-based control','PhD thesis, Vrije Universiteit Amsterdam & UNESP.',''],
+[2024,'Thesis','Gotardi, G. C.','Visually guided actions of urban traffic users: Towards an affordance-based approach','PhD thesis, Vrije Universiteit Amsterdam & UNESP.','10.5463/thesis.944'],
 [2023,'Article','Rodrigues, S. T., Delacosta, T. C., Barbieri, F. A., Paschoalino, G. P., Gotardi, G. C., Barela, J. A., Monteiro, H. L., Bosqueiro, J. R., & Polastri, P. F.','Diabetic older women without peripheral neuropathy amplify body sway but are capable of improving postural stability during a saccadic gaze task','Human Movement Science, 92, 103153.','10.1016/j.humov.2023.103153'],
 [2023,'Article','Penedo, T., Rodrigues, S. T., Gotardi, G. C., Simieli, L., Barela, J. A., Polastri, P. F., & Barbieri, F. A.','Gaze behavior data in the vitrine of human movement science: Considerations on eye-tracking technique','Brazilian Journal of Motor Behavior, 17(4), 75–88.','10.20338/bjmb.v17i4.352'],
 [2022,'Article','Gotardi, G. C., Barbieri, F. A., Simão, R. O., Pereira, V. A., Baptista, A. M., Imaizumi, L. F., Moretto, G., Navarro, M., Polastri, P. F., & Rodrigues, S. T.','Parkinson’s disease affects gaze behaviour and performance of drivers','Ergonomics, 65(9), 1302–1311.','10.1080/00140139.2022.2028901'],
