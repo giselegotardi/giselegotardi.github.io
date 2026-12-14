@@ -93,7 +93,7 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 <div>
 <h2>Welcome</h2>
 <p>I am a Marie Skłodowska-Curie Postdoctoral Fellow at the University of Portsmouth, UK. My research is grounded in ecological psychology (Gibson, 1979) and dynamical systems (Kelso &amp; Turvey, 1980).</p>
-<p>My current project, <a href="#emotion">eMotion for the Planet</a>, asks how cyclists' affective profile (their perceived control over riding, their riding confidence, and their fear or anxiety about riding) shapes what they perceive as possible on the road and how they ride through it.</p>
+<p>My current project, <a href="#emotion">eMotion for the Planet</a>, asks how cyclists' affective profile (their perceived control over falling, confidence and fear when cycling) shapes what they perceive as possible on the road and how they ride through it.</p>
 <div class="btns" style="margin-top:8px"><a class="btn p" href="#emotion">About the project</a><a class="btn s" style="color:var(--ink);border-color:var(--line)" href="#research">My research</a></div>
 </div>
 <div>
@@ -144,10 +144,10 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 <style>
 .emo{background:#163a33;color:#eaf5ef}
 .emo a{color:#9fe3c4}
-.emoh{background:#0f2b26;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px clamp(24px,4vw,56px);align-items:center;min-height:clamp(300px,34vw,440px);padding-block:clamp(24px,3vw,40px)}
+.emoh{background:#0f2b26;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 32px;align-items:center}
 .emoh p{color:#bfe6d3}
-.emoh img{width:clamp(220px,30vw,400px);height:auto;display:block;}
-@media(max-width:640px){.emoh{grid-template-columns:1fr}.emoh img{width:min(260px,70vw);justify-self:center;margin:0}}
+.emoh img{width:clamp(110px,13vw,160px);height:auto;display:block}
+@media(max-width:520px){.emoh{grid-template-columns:1fr}.emoh img{width:120px}}
 .e2{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(24px,4vw,56px);align-items:start}
 .e2 h3{color:#fff;margin-top:6px}
 .e2 figure{margin:0}
@@ -157,8 +157,32 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .steps li{position:relative;padding:0 0 14px 44px}
 .steps li b{display:block;color:#fff}
 .steps li::before{content:attr(data-n);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:#9fe3c4;color:#163a33;font:700 14px/30px Figtree,sans-serif;text-align:center}
-.row2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:40px;padding-top:30px;border-top:1px solid #2f5a50}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,3vw,40px);margin-top:40px;padding-top:30px;border-top:1px solid #2f5a50}
 .row2 h3{color:#fff}
+.upd{margin-top:40px;padding-top:30px;border-top:1px solid #2f5a50}
+.upd h3{color:#fff}
+.ug{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
+.log{list-style:none;padding:0;margin:0;border-left:2px solid #2f5a50}
+.log li{position:relative;padding:0 0 14px 22px}
+.log li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:#163a33;border:2.5px solid #9fe3c4}
+.log li.done::before{background:#9fe3c4}
+.log li.now::before{background:#ff7a59;border-color:#ff7a59}
+.log b{display:block;color:#fff;font-size:14.5px}
+.gl{font-weight:600;color:#fff;margin:0 0 8px}
+.gantt{display:grid;gap:8px}
+.gy,.gt{display:grid;grid-template-columns:repeat(24,minmax(0,1fr))}
+.gy{margin-left:190px;margin-right:110px;font-size:13px;color:#b4cfc3}
+.gy span{border-left:1px solid #2f5a50;padding-left:4px}
+.gr{display:grid;grid-template-columns:190px minmax(0,1fr) 110px;align-items:center;gap:0}
+.gn{font-size:14.5px;color:#eaf5ef;padding-right:10px}
+.gd{font-size:13.5px;color:#b4cfc3;white-space:nowrap;padding-left:10px}
+.gt{position:relative;height:22px;background:#123029;border-radius:6px}
+.gt i{grid-row:1;height:22px;border-radius:6px;background:#9fe3c4}
+.gt em{grid-row:1;height:22px;border-left:2px solid #ff7a59;background:rgba(255,122,89,.18)}
+.gk{font-size:13.5px;color:#b4cfc3;margin-top:10px}
+@media(max-width:860px){.ug{grid-template-columns:1fr}}
+@media(max-width:560px){.gy{margin-left:0;margin-right:0}.gr{grid-template-columns:1fr}.gd{padding-left:0}}
+
 .team{list-style:none;padding:0;margin:0}
 .team li{margin-bottom:8px}
 .team span{display:block;font-size:14.5px;color:#b4cfc3}
@@ -168,7 +192,7 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 
 </style>
 <section class="page" id="p-emotion">
-<div class="ph emoh"><img src="eMotion_logo_bike.png" alt="eMotion for the Planet logo: a cyclist riding on top of the Earth"><div><h1>eMotion for the Planet</h1><p>Affective affordances and engagement with climate-friendly transport</p></div></div>
+<div class="ph emoh"><div><h1>eMotion for the Planet</h1><p>Affective affordances and engagement with climate-friendly transport</p></div><img src="eMotion_logo_bike.png" alt="eMotion for the Planet logo: a cyclist riding on top of the Earth"></div>
 <div class="band emo"><div class="wrap">
 <div class="e2">
 <div>
@@ -189,19 +213,39 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 <figcaption>The aperture-crossing task from my earlier e-scooter study at CETAPS, University of Rouen Normandy. The new project builds on this set-up.</figcaption>
 </figure>
 </div>
+<div class="upd" id="updates">
+<h3>Updates</h3>
+<div class="ug">
+<ol class="log">
+<li class="done"><b>September 2026</b>The project started at the University of Portsmouth.</li>
+<li class="done"><b>December 2026</b>Paper from my earlier e-scooter study (Rouen) submitted for publication.</li>
+<li class="done"><b>December 2026</b>Ethics application submitted.</li>
+<li class="now"><b>Now</b>Pre-registering the studies on the Open Science Framework (OSF) and pilot testing the gap-crossing task.</li>
+</ol>
+<div>
+<p class="gl">Planned data collection</p>
+<div class="gantt" role="img" aria-label="Planned data collection: WP1 January to February 2027, WP2 March to May 2027, WP3 September to November 2027.">
+<div class="gy"><span style="grid-column:1/5">2026</span><span style="grid-column:5/17">2027</span><span style="grid-column:17/25">2028</span></div>
+<div class="gr"><span class="gn">WP1 · Co-design</span><div class="gt"><i style="grid-column:6/8"></i><em style="grid-column:4/5"></em></div><span class="gd">Jan–Feb 2027</span></div>
+<div class="gr"><span class="gn">WP2 · Affect and action</span><div class="gt"><i style="grid-column:8/11"></i><em style="grid-column:4/5"></em></div><span class="gd">Mar–May 2027</span></div>
+<div class="gr"><span class="gn">WP3 · Training</span><div class="gt"><i style="grid-column:14/17"></i><em style="grid-column:4/5"></em></div><span class="gd">Sep–Nov 2027</span></div>
+</div>
+<p class="gk">Orange line: we are here (December 2026). Project runs September 2026 – August 2028. Full record on <a href="https://cordis.europa.eu/project/id/101279128">CORDIS</a>.</p>
+</div>
+</div>
+</div>
 <div class="row2">
 <div><h3>Team</h3>
 <ul class="team">
 <li>Gisele Gotardi<span>Marie Skłodowska-Curie Fellow, University of Portsmouth, UK</span></li>
 <li>Matt Miller-Dicks<span>Supervisor, University of Portsmouth, UK</span></li>
 </ul>
-<h3 style="margin-top:18px">Collaborator</h3>
+<h3 style="margin-top:18px">Collaborators</h3>
 <ul class="team">
+<li>Martina Navarro<span>University of Portsmouth, UK</span></li>
+<li>Harry Ramsey<span>University of Portsmouth, UK</span></li>
 <li>Ludovic Seifert<span>University of Rouen Normandy, France</span></li>
 </ul></div>
-<div><h3>Updates</h3>
-<p><b>September 2026.</b> The project started at the University of Portsmouth.</p>
-<p style="font-size:14.5px;color:#b4cfc3">Full project record on <a href="https://cordis.europa.eu/project/id/101279128">CORDIS</a>.</p></div>
 <div class="eu"><h3>Funding</h3>
 <img src="EN_FundedbytheEU_RGB_POS.png" alt="Funded by the European Union">
 <p>This project has received funding from the European Union’s Horizon Europe research and innovation programme under the Marie Skłodowska-Curie grant agreement No 101279128. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Research Executive Agency (REA). Neither the European Union nor the granting authority can be held responsible for them.</p>
@@ -212,7 +256,7 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 
 <!-- ============ RESEARCH ============ -->
 <style>
-.lead{font-size:clamp(17px,1.8vw,19px);margin-bottom:30px}
+.lead{font-size:clamp(17px,1.8vw,19px);margin-bottom:30px;max-width:none}
 .themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .th{background:var(--tint);border-radius:16px;padding:22px 24px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:start}
 .th svg{width:52px;height:52px;color:var(--ink)}
@@ -223,7 +267,7 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 @media(max-width:760px){.themes{grid-template-columns:1fr}.th{grid-template-columns:1fr}}
 </style>
 <section class="page" id="p-research">
-<div class="ph"><h1>Research</h1><p>How do we perceive and act upon affordances?</p></div>
+<div class="ph"><h1>Research</h1></div>
 <div class="band"><div class="wrap">
 <p class="lead">Affordances are possibilities for action that emerge from the organism–environment relationship (Gibson, 1979; Chemero, 2003; Stoffregen, 2003). This concept is my main guide to discovery: how people perceive what they can do in their environment, how they adjust actions to stay within their action capabilities, and how behaviour unfolds over time. I investigate the role of affordances in the ongoing guidance of actions in dynamic situations, in real or simulated settings, using measures of gaze, movement and posture.</p>
 <div class="themes" id="themes"></div>
@@ -248,7 +292,7 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 @media(max-width:600px){.yr-g{grid-template-columns:1fr;gap:4px}}
 </style>
 <section class="page" id="p-publications">
-<div class="ph"><h1>Publications</h1><p>Also on <a style="color:#fff" href="https://scholar.google.com/citations?user=3zJhs2AAAAAJ&amp;hl=en">Google Scholar</a>.</p></div>
+<div class="ph"><h1>Publications</h1></div>
 <div class="band" style="background:var(--tint)"><div class="wrap">
 <div class="ctrl" role="group" aria-label="Filter publications">
 <input id="q" type="search" placeholder="Search title, author, journal" aria-label="Search publications">
