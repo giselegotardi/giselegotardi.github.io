@@ -320,6 +320,7 @@ nav a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 <button class="chip" data-k="Chapter" aria-pressed="false">Chapters</button>
 <button class="chip" data-k="Proceedings" aria-pressed="false">Proceedings</button>
 <button class="chip" data-k="Poster" aria-pressed="false">Posters</button>
+<button class="chip" data-k="Infographic" aria-pressed="false">Infographics</button>
 <button class="chip" data-k="Thesis" aria-pressed="false">Thesis</button>
 </div>
 <div id="plist"></div>
@@ -413,6 +414,7 @@ const th=[
 document.getElementById('themes').innerHTML=th.map((x,i)=>`<article class="th${i===4?' wide':''}"><svg viewBox="0 0 52 52" aria-hidden="true">${ic[x[0]]}</svg><div><h3>${esc(x[1])}</h3><p>${esc(x[2])}</p><p class="kp"><i>Suggested reading:</i> ${esc(x[3])}</p></div></article>`).join('');
 
 const P=[
+[2026,'Infographic','Gotardi, G. C., Zheng, R., & van der Kamp, J.','Infographic: Affordances in the ongoing guidance of action','Brazilian Journal of Motor Behavior, 20(1), e717.','10.20338/bjmb.v20i1.717'],
 [2024,'Poster','Gotardi, G. C., Miller-Dicks, M., & Seifert, L.','Nested affordances in person-object systems: How body- and action-scaling interplay to support calibration in aperture crossing','22nd International Conference on Perception and Action (ICPA), Trondheim, Norway.','','poster-2024-nested-affordances.pdf'],
 [2023,'Poster','Gotardi, G. C., Navarro, M., Savelsbergh, G. J. P., Rodrigues, S. T., & van der Kamp, J.','Styles of braking reveal scaling differences in cycling','21st International Conference on Perception and Action (ICPA), Guadalajara, Mexico.','','poster-2023-braking-styles.pdf'],
 [2023,'Poster','Gotardi, G. C., Miller-Dicks, M., & Seifert, L.','Calibration of nested affordances when navigating through apertures on an e-scooter','21st International Conference on Perception and Action (ICPA), Guadalajara, Mexico.','','poster-2023-escooter-calibration.pdf'],
